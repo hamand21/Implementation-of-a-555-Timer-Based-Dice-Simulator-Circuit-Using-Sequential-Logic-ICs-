@@ -1,1 +1,3 @@
 # Implementation-of-a-555-Timer-Based-Dice-Simulator-Circuit-Using-Sequential-Logic-ICs-
+
+This paper presents the design and implementation of a dice simulator circuit capable of generating random numbers between 1 and 6 without the use of a microcontroller. The proposed circuit uses a 555 Timer IC in astable mode to generate clock pulses, a CD4017 Decade Counter to count outputs sequentially, and a BCD to seven-segment decoder/driver IC to display the final count on a common-anode seven-segment display. A push button is employed to initiate the “rolling” effect, creating a realistic simulation of dice motion. The design demonstrates how simple analog and digital ICs can effectively emulate random number generation engagingly and educationally.
